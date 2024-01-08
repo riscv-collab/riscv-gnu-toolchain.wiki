@@ -1,3 +1,1 @@
-Welcome to the riscv-gnu-toolchain wiki!
-
-Hi John
+Hi! If you stumbled on this somehow, may as well check [this](https://github.com/angry-goose-initiative) out
